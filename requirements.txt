@@ -1,8 +1,4 @@
-Flask
-gunicorn
-pandas
-numpy
-scikit-learn
-plotly
-reportlab
-PyMuPDF
+fastapi
+uvicorn[standard]
+google-genai
+python-dotenv
